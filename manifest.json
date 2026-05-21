@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-review-helper",
+  "name": "Review Helper",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Create and read inline document review comments stored directly in Markdown.",
+  "author": "mato",
+  "isDesktopOnly": false
+}
